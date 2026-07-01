@@ -59,7 +59,7 @@ The objective of this project is to classify iris flowers into three different s
 ## Project Structure
 
 ```
-IRIS_FLOWER_CLASSIFICATION
+IRIS FLOWER CLASSIFICATION
 │
 ├── Dataset
 ├── screenshots
